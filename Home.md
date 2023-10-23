@@ -8,6 +8,6 @@
 
 ## 여정(Itinerary)
 * [`/itineraries` - 여정 등록](여정등록)
-* [`/itineraries/:itinerary_id` - 여정 수정](여정등록)
+* [`/itineraries/:itinerary_id` - 여정 수정](여정수정)
 
 
