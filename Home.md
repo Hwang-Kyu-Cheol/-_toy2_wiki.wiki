@@ -7,7 +7,6 @@
 * [`/trips/{id}` - 여행 수정](여행수정)
 
 ## 여정(Itinerary)
-* [`/itineraries` - 여정 등록](여정등록)
 * [`/itineraries` - 여정 리스트 등록](여정리스트등록)
 * [`/itineraries/{id}` - 여정 수정](여정수정)
 
